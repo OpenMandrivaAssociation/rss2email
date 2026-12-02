@@ -1,10 +1,10 @@
 Name:           rss2email
 Version:	3.14
-Release:	3
+Release:	4
 Summary:        Deliver news from RSS feeds to your smtp server as text or html mail
 Group:          Networking/News
 License:        GPLv3
-URL:            https://rss2email.infogami.com/
+URL:            https://github.com/rss2email/rss2email
 Source0:        https://files.pythonhosted.org/packages/source/r/rss2email/rss2email-%{version}.tar.gz
 #Patch0:         feedparser-version.patch
 BuildArch:      noarch
